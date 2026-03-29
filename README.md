@@ -59,15 +59,6 @@ Neutralinojs contributors:
 
 Image created with [contributors-img](https://contributors-img.firebaseapp.com).
 
-### Packaging Applications
-
-Neutralinojs currently does not include built-in installer generation support. Developers typically use external tools such as:
-
-- NSIS (Windows)
-- AppImage (Linux)
-- Debian packaging
-
-A CLI-based plugin solution can help streamline this process and provide a unified workflow.
 
 ## Subprojects
 
